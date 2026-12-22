@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dictator — поддержка</title>
+<meta name="description" content="Поддержка приложения «Dictator» для macOS: что оно делает, куда писать, известные ограничения.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f7f6f3;
+  --bg-card: #ffffff;
+  --ink: #1c1b19;
+  --ink-soft: #5d5a54;
+  --line: #e2dfd8;
+  --accent: #1f6f4a;
+  --accent-soft: #e8f2ec;
+  --warn: #8a5a12;
+  --warn-bg: #fdf3e2;
+  --warn-line: #e8d3a8;
+  --shadow: 0 1px 2px rgba(28, 27, 25, .06), 0 8px 24px rgba(28, 27, 25, .05);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16161a;
+    --bg-card: #1e1e23;
+    --ink: #eceae5;
+    --ink-soft: #a3a09a;
+    --line: #32323a;
+    --accent: #6fd39c;
+    --accent-soft: #1d2c25;
+    --warn: #e5bd77;
+    --warn-bg: #2a2417;
+    --warn-line: #4a3d23;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .3);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  padding: 0 20px 72px;
+}
+.wrap { max-width: 720px; margin: 0 auto; }
+header { padding: 56px 0 8px; }
+.mark {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 4px 12px;
+  margin-bottom: 20px;
+}
+h1 { font-size: 38px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -.02em; }
+h2 { font-size: 25px; line-height: 1.25; margin: 44px 0 12px; letter-spacing: -.01em; }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+.lede { font-size: 19px; color: var(--ink-soft); margin: 0 0 8px; }
+p { margin: 0 0 14px; }
+ul, ol { margin: 0 0 14px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); text-underline-offset: 2px; }
+kbd {
+  font: inherit;
+  font-size: .95em;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin: 20px 0;
+  box-shadow: var(--shadow);
+}
+.card p:last-child, .card ul:last-child, .card ol:last-child { margin-bottom: 0; }
+.card h3:first-child { margin-top: 0; }
+.contact {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 12px 12px 0;
+  padding: 18px 22px;
+  margin: 20px 0;
+}
+.contact p:last-child { margin-bottom: 0; }
+nav.langs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 14px 0 0;
+  font-size: 15px;
+}
+nav.langs a {
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+  border-radius: 999px;
+  padding: 5px 14px;
+  text-decoration: none;
+  color: var(--ink-soft);
+}
+hr.split { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
+footer {
+  margin-top: 48px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+footer a { margin-right: 18px; }
+@media (max-width: 520px) { h1 { font-size: 30px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="mark">Dictator · macOS</div>
+  <h1>Поддержка</h1>
+  <p class="lede">Support</p>
+  <nav class="langs">
+    <a href="#ru">Русский</a>
+    <a href="#en">English</a>
+    <a href="../index.html">О приложении</a>
+    <a href="../privacy/index.html">Приватность</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="ru" lang="ru">
+
+<h2>Что делает приложение</h2>
+
+<p>Dictator превращает речь в текст прямо на вашем Mac. Нажали <kbd>⌥D</kbd>,
+сказали, нажали <kbd>⌥D</kbd> ещё раз — готовый текст сам ложится в поле, куда
+вы диктовали.
+Распознавание идёт на самом компьютере: все три речевые модели едут
+внутри приложения, интернет не нужен ни для установки, ни для работы.</p>
+
+<p>Кроме диктовки в нём есть скриншот области экрана с прицелом и лупой, запись
+видео этого же куска экрана со звуком, редактор скриншота, «Получить текст» со
+скриншота, история буфера обмена, личный словарь, история диктовок и статистика по
+дням. Полный список — на <a href="../index.html">странице приложения</a>.</p>
+
+<h2>С чего начать</h2>
+
+<ol>
+  <li>Установите приложение из файла DMG — как это сделать, сказано на странице
+<a href="../ustanovka.html">«Установка»</a>.</li>
+<li>Запустите приложение и пройдите мастер знакомства. Он попросит микрофон —
+без него диктовка молчит — и «Универсальный доступ», чтобы текст вставлялся
+сам.</li>
+  <li>Первый запуск распаковывает на диск модель выбранного языка. Сколько места
+      это займёт, приложение говорит заранее. Качать при этом ничего не
+      нужно.</li>
+  <li>Нажмите <kbd>⌥D</kbd>, скажите фразу, нажмите <kbd>⌥D</kbd> ещё раз.
+      Текст сам встанет туда, где стоит курсор; без «Универсального доступа» он
+ждёт в буфере обмена под <kbd>⌘V</kbd>.</li>
+  <li>Язык диктовки выбирается в настройках. Можно не выбирать: первой строкой
+      списка стоит «Автоматически».</li>
+</ol>
+
+<h2>Известные ограничения</h2>
+
+<div class="card">
+<h3>Скриншот <kbd>⌥S</kbd> не даёт рамки на новом Mac</h3>
+<p>Пока разрешение «Запись экрана» не выдано, рамки не даст ни первое нажатие,
+ни второе, ни десятое. Системный диалог, который поднимает macOS, кнопки
+«Разрешить» не имеет вовсе — он только уводит в настройки, и показывается один
+раз за всю жизнь программы; дальше Dictator сам показывает кнопку «Открыть настройки».</p>
+<p>Дорога такая: «Системные настройки» → «Конфиденциальность и безопасность» → «Запись
+экрана и системного звука» → включить Dictator → дать macOS перезапустить
+приложение. После этого <kbd>⌥S</kbd> замораживает экран. Свериться, выдано
+разрешение или нет, можно на странице «Разрешения» в настройках приложения.</p>
+</div>
+
+<div class="card">
+<h3>Текст не вставляется в чужое окно сам</h3>
+<p>Значит, не выдан «Универсальный доступ». Пока его нет, приложение кладёт
+текст в буфер обмена, а <kbd>⌘V</kbd> нажимаете вы. Выдать: «Системные
+настройки» → «Конфиденциальность и безопасность» → «Универсальный доступ» →
+включить Dictator. Свериться можно на странице «Разрешения» в настройках
+приложения.</p>
+</div>
+
+<div class="card">
+<h3>Горячая клавиша молчит</h3>
+<p>Значит, сочетание держит другая программа на этом Mac. Переназначить можно
+любую команду: «Настройки» → «Сочетания клавиш» — нажмите на само сочетание и
+наберите новое. Годится любое с ⌃, ⌥, ⇧ или ⌘ или F-клавиша сама по себе
+(F1–F12); выключить можно все, кроме диктовки. Все команды продублированы в
+меню приложения и в меню круга.</p>
+</div>
+
+<div class="card">
+<h3>Прочее, о чём стоит знать заранее</h3>
+<ul>
+  <li>Языков диктовки восемь, работает один выбранный: казахский, русский,
+      английский, испанский, французский, немецкий, итальянский, португальский.
+      Казахская модель знаков препинания не ставит. Языки интерфейса — русский
+      и английский.</li>
+  <li>Первый выпуск бесплатный целиком: ни платы, ни подписки, ни счётчика
+      остатка. Ни время диктовки, ни число скриншотов ничем не ограничены.</li>
+  <li>Запись экрана останавливается сама через час — забытая запись не съест
+      диск.</li>
+  <li>Без «Универсального доступа» качели <kbd>⌥W</kbd> поднимают наверх
+      приложение целиком, а не то самое окно: точнее без него нельзя.</li>
+  <li>Если микрофон ничего не слышит, через двадцать секунд появится плашка
+      «Пока не слышу голоса». Запись при этом продолжается — она ничего не
+      обрывает.</li>
+  <li>Нужны macOS 15 или новее и Mac на Apple Silicon (M1 и новее); на Mac с
+Intel Dictator не работает.</li>
+<li>Обновления приходят сами: раз в день приложение смотрит страницу выпусков
+на GitHub. Выключатель «Обновлять автоматически» — в «О программе»;
+подробнее — на странице <a href="../privacy/index.html">приватности</a>.</li>
+</ul>
+</div>
+
+<h2>Куда писать</h2>
+
+<div class="contact">
+<p><b>Instagram:</b>
+<a href="https://instagram.com/_elvis.kz_">instagram.com/_elvis.kz_</a></p>
+<p>Если приложение упало, приложите к сообщению отчёт: приложение предлагает его
+системной кнопкой «Поделиться». Аудио и распознанного текста в отчёте нет.</p>
+</div>
+
+<p>Что помогает ответить быстрее: версия macOS, версия приложения (окно «О
+программе»), выбранный язык диктовки и что именно вы нажали перед тем, как
+что-то пошло не так.</p>
+
+</section>
+
+<hr class="split">
+
+<section id="en" lang="en">
+
+<h2>What the app does</h2>
+
+<p>Dictator turns speech into text right on your Mac. Press <kbd>⌥D</kbd>, say
+what you mean, press <kbd>⌥D</kbd> again — the finished text lands by itself in
+the field you dictated into. Recognition runs on the computer itself: all three speech
+models ship inside the app, and no internet is needed either to install them or
+to work.</p>
+
+<p>Besides dictation there is an area screenshot with a crosshair and a
+magnifier, video recording of the same piece of screen with sound, a shot
+editor, "Get the text" off a shot, clipboard history, a personal dictionary,
+dictation history and per-day statistics. The full list is on the
+<a href="../index.html">app page</a>.</p>
+
+<h2>Getting started</h2>
+
+<ol>
+  <li>Install the app from the DMG file — the
+<a href="../ustanovka.html#en">Installing</a> page shows how.</li>
+<li>Launch the app and go through the setup wizard. It asks for the
+microphone — without it dictation stays silent — and for Accessibility, so the
+text can paste itself.</li>
+  <li>The first launch unpacks the chosen language's model onto the disk. The
+      app states beforehand how much space that takes. Nothing is
+      downloaded.</li>
+  <li>Press <kbd>⌥D</kbd>, say a sentence, press <kbd>⌥D</kbd> again. The text appears
+where your cursor is; without Accessibility it waits on the clipboard for
+<kbd>⌘V</kbd>.</li>
+  <li>The dictation language is chosen in Settings. You need not choose: the
+      first line of the list is "Automatic".</li>
+</ol>
+
+<h2>Known limitations</h2>
+
+<div class="card">
+<h3><kbd>⌥S</kbd> gives no frame on a new Mac</h3>
+<p>Until the Screen Recording permission is granted, no frame appears — not on
+the first press, not on the second, not on the tenth. The system dialog macOS
+raises has no Allow button at all; it only leads to Settings, and it is shown
+once in the app's lifetime; after that Dictator shows its own “Open Settings” button.</p>
+<p>The path: System Settings → Privacy &amp; Security → Screen &amp; System Audio
+Recording → turn Dictator on → let macOS quit and reopen the app. After that
+<kbd>⌥S</kbd> freezes the screen. You can check whether the permission is
+granted on the Permissions page in the app's settings.</p>
+</div>
+
+<div class="card">
+<h3>The text does not paste itself into another app</h3>
+<p>That means Accessibility has not been granted. Until it is, the app puts the
+text on the clipboard and you press <kbd>⌘V</kbd>. To grant it: System Settings
+→ Privacy &amp; Security → Accessibility → turn Dictator on. You can check it on
+the Permissions page in the app's settings.</p>
+</div>
+
+<div class="card">
+<h3>A shortcut stays silent</h3>
+<p>That means another app on this Mac holds it. Every shortcut can be reassigned
+in Settings → Keyboard shortcuts: click the combination itself and type a new one. Any
+combination with ⌃, ⌥, ⇧ or ⌘ will do, or an F key on its own (F1–F12), and
+all of them but dictation can be
+switched off. Every command is duplicated in the app menu and in the circle's
+menu.</p>
+</div>
+
+<div class="card">
+<h3>Other things worth knowing in advance</h3>
+<ul>
+  <li>There are eight dictation languages, one active at a time: Kazakh,
+      Russian, English, Spanish, French, German, Italian and Portuguese. The
+      Kazakh model puts in no punctuation. The interface languages are Russian
+      and English.</li>
+  <li>The first release is free, all of it: no fee, no subscription, no counter
+      ticking down. Neither dictation time nor the number of screenshots is
+      capped.</li>
+  <li>A screen recording stops itself after an hour — a forgotten one will not
+      eat the disk.</li>
+  <li>Without Accessibility the <kbd>⌥W</kbd> swing raises the whole app, not
+      that exact window: it cannot be more precise without it.</li>
+  <li>If the microphone hears nothing, after twenty seconds a notice says so.
+      The recording keeps running — nothing is cut off.</li>
+  <li>macOS 15 or later and an Apple silicon Mac (M1 or newer) are required;
+Dictator does not run on Intel Macs.</li>
+<li>Updates arrive by themselves: once a day the app looks at the releases page
+on GitHub. The "Update automatically" switch is in About; more on the
+<a href="../privacy/index.html">privacy page</a>.</li>
+</ul>
+</div>
+
+<h2>How to reach us</h2>
+
+<div class="contact">
+<p><b>Instagram:</b>
+<a href="https://instagram.com/_elvis.kz_">instagram.com/_elvis.kz_</a></p>
+<p>If the app crashed, attach the report: the app offers it through the system
+Share button. The report contains no audio and no recognised text.</p>
+</div>
+
+<p>What helps us answer faster: your macOS version, the app version (the About
+window), the dictation language you picked, and what exactly you pressed before
+things went wrong.</p>
+
+</section>
+
+</main>
+
+<footer>
+  <a href="../index.html">Dictator</a>
+  <a href="../privacy/index.html">Приватность / Privacy</a>
+  <p>© 2026 Dictator</p>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dictator — политика приватности</title>
+<meta name="description" content="Политика приватности приложения «Dictator» для macOS: данные не собираются, аудио и текст остаются на вашем Mac.">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f7f6f3;
+  --bg-card: #ffffff;
+  --ink: #1c1b19;
+  --ink-soft: #5d5a54;
+  --line: #e2dfd8;
+  --accent: #1f6f4a;
+  --accent-soft: #e8f2ec;
+  --shadow: 0 1px 2px rgba(28, 27, 25, .06), 0 8px 24px rgba(28, 27, 25, .05);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16161a;
+    --bg-card: #1e1e23;
+    --ink: #eceae5;
+    --ink-soft: #a3a09a;
+    --line: #32323a;
+    --accent: #6fd39c;
+    --accent-soft: #1d2c25;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 8px 24px rgba(0, 0, 0, .3);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  padding: 0 20px 72px;
+}
+.wrap { max-width: 720px; margin: 0 auto; }
+header { padding: 56px 0 8px; }
+.mark {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 4px 12px;
+  margin-bottom: 20px;
+}
+h1 { font-size: 38px; line-height: 1.15; margin: 0 0 12px; letter-spacing: -.02em; }
+h2 { font-size: 25px; line-height: 1.25; margin: 44px 0 12px; letter-spacing: -.01em; }
+h3 { font-size: 18px; margin: 28px 0 8px; }
+.lede { font-size: 19px; color: var(--ink-soft); margin: 0 0 8px; }
+p { margin: 0 0 14px; }
+ul { margin: 0 0 14px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+a { color: var(--accent); text-underline-offset: 2px; }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .88em;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 1px 5px;
+  overflow-wrap: anywhere;
+}
+kbd {
+  font: inherit;
+  font-size: .95em;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px 22px;
+  margin: 20px 0;
+  box-shadow: var(--shadow);
+}
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+.headline {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: 0 12px 12px 0;
+  padding: 18px 22px;
+  margin: 24px 0;
+  font-size: 19px;
+}
+.headline p:last-child { margin-bottom: 0; }
+nav.langs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 14px 0 0;
+  font-size: 15px;
+}
+nav.langs a {
+  border: 1px solid var(--line);
+  background: var(--bg-card);
+  border-radius: 999px;
+  padding: 5px 14px;
+  text-decoration: none;
+  color: var(--ink-soft);
+}
+.stamp { color: var(--ink-soft); font-size: 15px; margin-top: 4px; }
+hr.split { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
+footer {
+  margin-top: 48px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+footer a { margin-right: 18px; }
+@media (max-width: 520px) { h1 { font-size: 30px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="mark">Dictator · macOS</div>
+  <h1>Политика приватности</h1>
+  <p class="lede">Privacy Policy</p>
+  <p class="stamp">Действует с 13 декабря 2026 · In effect since 13 December 2026</p>
+  <nav class="langs">
+    <a href="#ru">Русский</a>
+    <a href="#en">English</a>
+    <a href="../index.html">О приложении</a>
+    <a href="../support/index.html">Поддержка</a>
+    <a href="../proverka.html">Проверить самому</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="ru" lang="ru">
+
+<div class="headline">
+<p><b>Приложение «Dictator» не собирает никаких данных.</b> Ваш голос, ваш
+текст, история, словарь, скриншоты и статистика остаются на вашем Mac.
+Ни разработчику, ни третьим лицам ничего из этого не уходит.</p>
+</div>
+
+<h2>Почему это не просто обещание</h2>
+
+<p>В сеть Dictator ходит ровно за одним — за своей новой версией (подробнее
+ниже, в «Честных оговорках»). Другого сетевого кода в приложении нет: ни одного
+вызова, которым можно отправить голос, текст или что-то ещё, ни одного адреса,
+кроме страницы выпусков на GitHub. За этим следит проверка при каждой сборке.
+Как убедиться в этом своими глазами, не веря нам на слово, — на странице
+<a href="../proverka.html">«Как проверить, куда Dictator ходит в сеть»</a>. Распознавание
+речи идёт внутри самого процесса приложения, а все три речевые модели едут
+внутри установочного файла — поэтому и загрузка большая, и поэтому же приложению не
+нужно ничего докачивать ни в первый запуск, ни потом.</p>
+
+<p>Приложение подписано сертификатом разработчика и проверено Apple
+(нотаризовано). Работает оно без песочницы App Store — иначе не смогло бы само
+вставлять текст в чужие окна, — поэтому слово держит сам код и проверка при
+каждой сборке, а убедиться, что оно держится, можно сетевым фильтром.</p>
+
+<h2>Что и где хранится на вашем Mac</h2>
+
+<ul>
+  <li><b>Записи диктовок</b> — аудио и распознанный текст. Лежат в данных
+приложения:
+<code>~/Library/Application&nbsp;Support/Dictatorik/Recordings</code>.
+      Срок хранения выбираете вы в настройках.</li>
+  <li><b>Личный словарь</b> — имена, термины и написания, которые вы поправили.
+      Отдельный файл, переживает переустановку.</li>
+  <li><b>История буфера обмена</b> — тексты, картинки и файлы, которые вы
+      копировали. Приезжает выключенной: пока вы её не включили, ничего не
+      копится. Включается и выключается целиком в настройках.</li>
+  <li><b>Скриншоты и записанные ролики</b> — файлы на диске.</li>
+  <li><b>Статистика и настройки</b> — счёт наговоренного по дням и ваши
+      предпочтения.</li>
+</ul>
+
+<p>Всё перечисленное удаляется вами: одна запись, вся история или все локальные
+данные — в один приём, из настроек приложения.</p>
+
+<h2>Разрешения macOS, о которых просит приложение</h2>
+
+<ul>
+  <li><b>Микрофон</b> — ради диктовки и ради голоса в записи экрана. О нём
+      просит мастер знакомства, по вашему нажатию.</li>
+  <li><b>«Запись экрана»</b> — ради скриншота и видео. Система спрашивает о ней,
+      когда вы сами просите скриншот (<kbd>⌥S</kbd> или команда в меню), и никогда
+      в фоне.</li>
+  <li><b>Чтение буфера обмена</b> — с macOS 15 система спрашивает об этом сама,
+      без вашего нажатия. Буфер читают два места: история буфера (приезжает
+      выключенной, включается в настройках) и доставка диктовки — там, где вставки
+      нет или текст печатается клавишами, она смотрит, не лежит ли в буфере
+      скопированное вами, чтобы не затереть его. Копии,
+      помеченные менеджерами паролей, не читаются ни тем, ни другим.</li>
+</ul>
+
+<p>Отказ ни в одном не ломает остального: без микрофона молчит только диктовка,
+без «Записи экрана» — только съёмка.</p>
+
+<p><b>«Мониторинг ввода» приложение не просит никогда.</b> Горячие клавиши
+достаются ему системной регистрацией, которой не нужно ни одного разрешения.
+«Универсальный доступ» нужен только по желанию — чтобы текст сам вставлялся в
+чужое окно; выдаёте его вы, в «Системных настройках». С ним приложение ставит
+перехват клавиш и мыши и смотрит в нём лишь на свои сочетания и жесты: ничего не
+записывается и не сохраняется.</p>
+
+<h2>Честные оговорки</h2>
+
+<div class="card">
+<h3>Отчёт об ошибке отправляете вы сами</h3>
+<p>Если приложение упало, отчёт пишется на этот же Mac. Отправить его можно
+только явным действием: через системное меню «Поделиться», где вы сами
+выбираете получателя и способ. Аудио и распознанного текста в отчёте нет.
+Автоматической отправки нет ни при каких обстоятельствах.</p>
+<p>Так же, только по вашему нажатию «Поделиться моими темами…», уходит архив
+ваших тем свечения: в нём настройки света, имена тем и имя пользователя этого
+Mac одним словом. Аудио и текста в нём нет, получателя выбираете вы.</p>
+</div>
+
+<div class="card">
+<h3>Обновления — единственный выход в сеть</h3>
+<p>Раз в день, не во время диктовки, Dictator читает с GitHub короткий файл о
+последнем выпуске (<code>github.com/ElvisIglikov/Dictator-releases</code>) и,
+если вышла версия новее, скачивает её в фоне оттуда же. Запрос анонимный: ни
+вашей версии, ни данных о Mac, ни звука, ни текста, без кук; GitHub, как любой
+сайт, видит только адрес подключения. Новая версия ставится, только если
+сошлись размер, контрольная сумма и подпись того же разработчика, — при выходе
+из программы; настройки и данные не трогаются.
+Выключатель «Обновлять автоматически» — в «Настройки → О программе»: выключен — ни одного запроса.
+«Проверить обновления…» по-прежнему открывает страницу выпусков в вашем
+браузере.</p>
+</div>
+
+<h2>Ссылки наружу</h2>
+
+<p>Все адреса, которые есть в приложении, открывает ваш системный браузер по
+вашему нажатию: страница автора и две локальные заметки («Как говорить с
+Dictator», «Мак с закрытой крышкой») в разделе «О программе» и страница выпусков
+у пункта «Проверить обновления…». Встроенного браузера в приложении нет, и сам Dictator
+по этим адресам ничего не загружает.</p>
+
+<h2>Свет на этом сайте</h2>
+
+<p>На главной странице горит тот же свет, что в программе. Микрофон он спрашивает
+только по нажатию «Попробовать голосом» — и только для света: звук остаётся в
+вашем браузере, из него считается громкость по частотам, ничего не записывается и
+никуда не отправляется. Расшифровки на сайте нет — её делает Dictator на вашем Mac.
+«Стоп» или Esc выключают микрофон.</p>
+
+<h2>Чего нет вовсе</h2>
+
+<ul>
+  <li>аналитики, телеметрии и рекламных SDK;</li>
+  <li>аккаунта, регистрации и входа — их нет в приложении в принципе;</li>
+  <li>облачного распознавания и облачного «улучшения» текста;</li>
+  <li>удалённых отчётов о сбоях;</li>
+  <li>сетевых запросов, кроме проверки и скачивания собственных обновлений.</li>
+</ul>
+
+<h2>Дети</h2>
+
+<p>Приложение не показывает содержимого от себя или от третьих лиц, не даёт
+общения между пользователями и из сети загружает только собственные
+обновления. Данные детей оно не собирает так же, как не собирает
+ничьи.</p>
+
+<h2>Изменения этой политики</h2>
+
+<p>Если приложению когда-нибудь понадобится делать с данными что-то другое, это
+будет написано здесь и в самом приложении, на странице «Приватность», до того
+как заработает.</p>
+
+<h2>Связаться</h2>
+
+<p>Вопросы про приватность — на <a href="../support/index.html">странице
+поддержки</a>, там же указан адрес.</p>
+
+</section>
+
+<hr class="split">
+
+<section id="en" lang="en">
+
+<div class="headline">
+<p><b>Dictator collects no data.</b> Your voice, your text, the history, the
+dictionary, your screenshots and the statistics stay on your Mac. Nothing goes
+of it goes to the developer or to any third party.</p>
+</div>
+
+<h2>Why this is more than a promise</h2>
+
+<p>Dictator goes online for exactly one thing — its own new version (more on
+that below, under the honest exceptions). The app has no other networking code:
+not a single call that could send your voice, your text or anything else, not a
+single address besides the releases page on GitHub. A check guards this on every
+build. To see it with your own eyes rather than take our word for it, read
+<a href="../proverka.html">“How to check where Dictator goes online”</a>.
+Speech recognition runs
+inside the app's own process, and all three speech models ship inside the installer.
+That is why the download is large, and it is also why the app never needs to
+fetch anything, neither on the first launch nor later.</p>
+
+<p>The app is signed with the developer's certificate and notarised by Apple. It
+runs outside the App Store sandbox — otherwise it could not paste text into
+other apps by itself — so what keeps the promise is the code and the check on
+every build, and a network filter lets you see that it is kept.</p>
+
+<h2>What is stored, and where</h2>
+
+<ul>
+  <li><b>Dictation recordings</b> — audio and recognised text, kept in the app's
+own data:
+<code>~/Library/Application&nbsp;Support/Dictatorik/Recordings</code>.
+      You choose the retention period in Settings.</li>
+  <li><b>The personal dictionary</b> — names, terms and spellings you corrected.
+      Its own file; it survives reinstalling.</li>
+  <li><b>Clipboard history</b> — texts, images and files you copied. It arrives
+      switched off: nothing is collected until you turn it on. You switch it on,
+      or off entirely, in Settings.</li>
+  <li><b>Screenshots and recorded videos</b> — files on the disk.</li>
+  <li><b>Statistics and settings</b> — a per-day count of what you dictated and
+      your preferences.</li>
+</ul>
+
+<p>All of it is deleted by you: a single recording, the whole history, or every
+local file — in one go, from the app's settings.</p>
+
+<h2>macOS permissions the app asks for</h2>
+
+<ul>
+  <li><b>Microphone</b> — for dictation and for your voice in a screen
+      recording. The setup wizard asks for it, on a button.</li>
+  <li><b>Screen Recording</b> — for screenshots and video. The system asks when
+      you ask for a shot yourself (<kbd>⌥S</kbd> or the menu command), never in
+      the background.</li>
+  <li><b>Reading the clipboard</b> — from macOS 15 the system raises this one by
+      itself, nothing pressed. Two places read the clipboard: the history
+      (switched off out of the box, turned on in Settings) and dictation delivery:
+      where there is no paste or the text is typed out, it checks whether your
+      own copy is still there so as not to overwrite it.
+Items marked by password managers are read by neither.</li>
+</ul>
+
+<p>Refusing any of them breaks nothing else: without the microphone only
+dictation goes quiet, without Screen Recording only the shots.</p>
+
+<p><b>The app never asks for Input Monitoring.</b> Its shortcuts are claimed
+through the system hotkey registration, which needs no permission.
+Accessibility is needed only if you want it — so that text pastes itself into
+another app; you grant it yourself, in System Settings. With it the app installs
+a key and mouse interceptor and looks there only for its own shortcuts and
+gestures: nothing is recorded or kept.</p>
+
+<h2>Honest exceptions</h2>
+
+<div class="card">
+<h3>A crash report is sent by you, if at all</h3>
+<p>If the app crashes, the report is written to this same Mac. It can only be
+sent by an explicit action of yours — through the system Share menu, where you
+pick the recipient and the method. The report contains no audio and no
+recognised text. There is no automatic sending under any circumstances.</p>
+<p>The same goes, only when you press “Share my themes…”, for an archive of your
+glow themes: it holds the light settings, the theme names and this Mac's user
+name as one word. There is no audio or text in it, and you pick the recipient.</p>
+</div>
+
+<div class="card">
+<h3>Updates are the only way online</h3>
+<p>Once a day, never during dictation, Dictator reads a short file about the
+latest release from GitHub (<code>github.com/ElvisIglikov/Dictator-releases</code>)
+and, if a newer version is out, downloads it in the background from the same
+place. The request is anonymous: no version of yours, no data about your Mac, no
+sound, no text, no cookies; GitHub, like any website, sees only the connection's
+address. A new version is installed only if its size, checksum and the same
+developer's signature all match — when you quit the app; your settings and data
+are left alone. The “Update automatically” switch is in Settings → About: off
+means not a single request. “Check for Updates…” still opens the releases page
+in your browser.</p>
+</div>
+
+<h2>Links that lead outside</h2>
+
+<p>Every address in the app is opened by your system browser, on your click: the
+author's page and two local notes (“How to talk to Dictator”, “A Mac with the lid
+closed”) in About, and the releases page behind “Check for Updates…”.
+The app has no built-in browser, and it fetches nothing from those addresses
+itself.</p>
+
+<h2>The light on this website</h2>
+
+<p>The home page shows the same light as the app. It asks for the microphone only
+when you press “Try it with your voice”, and only for the light: the sound stays in
+your browser, where it is turned into loudness per frequency band; nothing is
+recorded and nothing is sent anywhere. There is no transcription on the website —
+Dictator does that on your Mac. “Stop” or Esc turns the microphone off.</p>
+
+<h2>What there is none of</h2>
+
+<ul>
+  <li>analytics, telemetry and advertising SDKs;</li>
+  <li>an account, a sign-up or a login — the app has none of these at all;</li>
+  <li>cloud recognition or cloud "improvement" of the text;</li>
+  <li>remote crash reporting;</li>
+  <li>network requests other than checking for and downloading its own updates.</li>
+</ul>
+
+<h2>Children</h2>
+
+<p>The app shows no content of its own or from third parties, offers no
+communication between users and downloads nothing from the network but its own
+updates. It
+collects no children's data, just as it collects nobody's.</p>
+
+<h2>Changes to this policy</h2>
+
+<p>If the app ever needs to do something else with your data, it will be written
+here and in the app's own Privacy page before it starts working.</p>
+
+<h2>Contact</h2>
+
+<p>Privacy questions go to the <a href="../support/index.html">support page</a>,
+where the address is given.</p>
+
+</section>
+
+</main>
+
+<footer>
+  <a href="../index.html">Dictator</a>
+  <a href="../support/index.html">Поддержка / Support</a>
+  <a href="../proverka.html">Проверить самому / Check it yourself</a>
+  <p>© 2026 Dictator</p>
+</footer>
+
+</div>
+</body>
+</html>
